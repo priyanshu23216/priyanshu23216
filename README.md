@@ -1,13 +1,13 @@
 <div align="center">
 
-  <!-- Custom Apple Keynote Animated Header (Shimmer + Aurora + Rotating Taglines) -->
+  <!-- Custom Animated Header (Shimmer + Aurora + Rotating Taglines) -->
   <a href="https://github.com/priyanshu23216">
-    <img width="100%" src="./assets/apple-hero.svg" alt="Priyanshu Singh — Full Stack Developer" />
+    <img width="100%" src="./assets/apple-hero.svg" alt="Priyanshu Singh - Full Stack Developer" />
   </a>
 
   <br/><br/>
 
-  <!-- Apple Action Pills -->
+  <!-- Action Pills -->
   <a href="https://www.linkedin.com/in/priyanshu-singh-97a4782ab/">
     <img src="https://img.shields.io/badge/LinkedIn-0071E3?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -37,7 +37,7 @@
   <tr>
     <td width="50%" valign="top">
       <h4>Full-Stack Systems</h4>
-      End-to-end web products engineered with <strong>React</strong>, crisp Apple-inspired UI/UX, modular <strong>Node.js &amp; Express</strong> backends, and strict <strong>Zod</strong> schema validation.
+      End-to-end web products engineered with <strong>React</strong>, crisp minimalist UI/UX, modular <strong>Node.js &amp; Express</strong> backends, and strict <strong>Zod</strong> schema validation.
     </td>
     <td width="50%" valign="top">
       <h4>Databases &amp; Caching</h4>
@@ -62,7 +62,7 @@
 
 <div align="center">
   <h2>Featured Work</h2>
-  <p><strong>Stayora</strong> — Full-stack, security-hardened hospitality marketplace.</p>
+  <p><strong>Stayora</strong> &middot; Full-stack, security-hardened hospitality marketplace.</p>
   <p>
     11-table MySQL schema &middot; O(1) Redis cache with MySQL fallback &middot; ACID multi-room booking engine &middot; Host &amp; Admin portals &middot; Verified Google OAuth &amp; CSRF defense
   </p>
@@ -79,7 +79,7 @@
 <div align="center">
   <h2>AI Tools &amp; Agentic Stack</h2>
 
-  <!-- Apple Intelligence Racing Border Animation -->
+  <!-- Racing Glow Border Animation -->
   <img width="100%" src="./assets/apple-ai-banner.svg" alt="AI-Accelerated Engineering" />
 
   <br/><br/>
@@ -147,7 +147,7 @@
 
   <br/>
 
-  <!-- Live Apple-Blue Contribution Graph (Zero 402 Errors) -->
+  <!-- Live Contribution Graph -->
   <img width="94%" src="https://ghchart.rshah.org/0071e3/priyanshu23216" alt="Priyanshu Singh Contribution Graph" />
 
   <br/><br/>
@@ -161,7 +161,7 @@
 
   <br/><br/>
 
-  <!-- Apple Jet Black & Blue Animated Streak Card (IST) -->
+  <!-- Animated Streak Card (IST) -->
   <img width="86%" src="https://streak-stats.demolab.com?user=priyanshu23216&timezone=Asia/Kolkata&hide_border=true&background=000000&ring=0071E3&fire=2997FF&currStreakLabel=2997FF&sideLabels=A1A1A6&currStreakNum=F5F5F7&sideNums=F5F5F7&dates=86868B&stroke=1D1D1F" alt="GitHub Streak Stats (IST)" />
 
   <br/><br/>
@@ -202,15 +202,15 @@
 <table width="100%">
   <tr>
     <td width="33%" valign="top">
-      <strong>01 · Cloud &amp; Containers</strong><br/>
+      <strong>01 &middot; Cloud &amp; Containers</strong><br/>
       Shipping reproducible Node.js + MySQL + Redis workloads with Docker on Microsoft Azure.
     </td>
     <td width="33%" valign="top">
-      <strong>02 · Production Security</strong><br/>
+      <strong>02 &middot; Production Security</strong><br/>
       Hardening stateful auth, payment webhooks, audit trails, and zero-trust RBAC across apps.
     </td>
     <td width="33%" valign="top">
-      <strong>03 · C++ DSA &amp; Performance</strong><br/>
+      <strong>03 &middot; C++ DSA &amp; Performance</strong><br/>
       Writing low-latency, memory-efficient algorithms and scaling high-concurrency backends.
     </td>
   </tr>
@@ -220,7 +220,7 @@
 
 <div align="center">
   <blockquote>
-    <em>"Design is not just what it looks like and feels like. Design is how it works."</em> — <strong>Steve Jobs</strong>
+    <em>"Design is not just what it looks like and feels like. Design is how it works."</em> &middot; <strong>Steve Jobs</strong>
   </blockquote>
 
   <br/>
@@ -235,6 +235,6 @@
 
   <br/><br/>
 
-  <!-- Flowing Apple Wave Animated Footer -->
+  <!-- Flowing Wave Animated Footer -->
   <img width="100%" src="./assets/apple-footer.svg" alt="Built with Precision by Priyanshu Singh" />
 </div>
