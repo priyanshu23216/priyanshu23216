@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 124" width="100%" role="img" aria-label="AI-Accelerated Engineering Workflow">
+  <defs>
+    <linearGradient id="siriGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2997ff"/>
+      <stop offset="33%" stop-color="#64d2ff"/>
+      <stop offset="66%" stop-color="#bf5af2"/>
+      <stop offset="100%" stop-color="#ff375f"/>
+    </linearGradient>
+
+    <radialGradient id="aiAura" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#0071e3" stop-opacity="0.2"/>
+      <stop offset="55%" stop-color="#bf5af2" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <style>
+      .font-apple {
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Segoe UI", Helvetica, Arial, sans-serif;
+      }
+      .race-border {
+        stroke-dasharray: 280 2360;
+        animation: borderRace 4.8s linear infinite;
+      }
+      .sparkle-pulse {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: sparkle 3.2s ease-in-out infinite;
+      }
+      @keyframes borderRace {
+        from { stroke-dashoffset: 0; }
+        to   { stroke-dashoffset: -2640; }
+      }
+      @keyframes sparkle {
+        0%, 100% { transform: scale(1) rotate(0deg); opacity: 0.9; }
+        50%      { transform: scale(1.18) rotate(12deg); opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="1196" height="120" rx="24" fill="#07080d"/>
+  <rect x="2" y="2" width="1196" height="120" rx="24" fill="url(#aiAura)"/>
+
+  <!-- Base Subtle Hairline -->
+  <rect x="2" y="2" width="1196" height="120" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1.5"/>
+
+  <!-- Apple Intelligence Racing Glow Border -->
+  <rect x="2" y="2" width="1196" height="120" rx="24" fill="none" stroke="url(#siriGlow)" stroke-width="2.5" stroke-linecap="round" class="race-border"/>
+
+  <!-- Sparkle Icon -->
+  <g transform="translate(414, 34)" class="sparkle-pulse">
+    <path d="M12 0 C12.8 7.2 16.8 11.2 24 12 C16.8 12.8 12.8 16.8 12 24 C11.2 16.8 7.2 12.8 0 12 C7.2 11.2 11.2 7.2 12 0 Z" fill="url(#siriGlow)"/>
+  </g>
+
+  <text x="615" y="54" text-anchor="middle" fill="#f5f5f7" font-size="23" font-weight="600" letter-spacing="-0.018em" class="font-apple">
+    AI-Accelerated Engineering
+  </text>
+
+  <text x="600" y="86" text-anchor="middle" fill="#a1a1a6" font-size="15" font-weight="400" class="font-apple">
+    Shipping production software faster with agentic coding, AI pair-programming &amp; automated verification.
+  </text>
+</svg>
