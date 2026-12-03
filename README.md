@@ -16,10 +16,6 @@
     <img src="https://img.shields.io/badge/GitHub-1D1D1F?style=for-the-badge&logo=github&logoColor=F5F5F7" alt="GitHub" />
   </a>
   &nbsp;
-  <a href="https://github.com/priyanshu23216/stayora">
-    <img src="https://img.shields.io/badge/Flagship%20Project-Stayora-0071E3?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Stayora" />
-  </a>
-  &nbsp;
   <img src="https://komarev.com/ghpvc/?username=priyanshu23216&label=PROFILE%20VIEWS&color=1D1D1F&style=for-the-badge" alt="Profile Views" />
 
 </div>
@@ -55,22 +51,6 @@
     </td>
   </tr>
 </table>
-
-<br/>
-
----
-
-<div align="center">
-  <h2>Featured Work</h2>
-  <p><strong>Stayora</strong> &middot; Full-stack, security-hardened hospitality marketplace.</p>
-  <p>
-    11-table MySQL schema &middot; O(1) Redis cache with MySQL fallback &middot; ACID multi-room booking engine &middot; Host &amp; Admin portals &middot; Verified Google OAuth &amp; CSRF defense
-  </p>
-  <br/>
-  <a href="https://github.com/priyanshu23216/stayora">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=priyanshu23216&repo=stayora&hide_border=true&bg_color=0D0E11&title_color=F5F5F7&text_color=A1A1A6&icon_color=0071E3" alt="Stayora Repository" />
-  </a>
-</div>
 
 <br/>
 
@@ -142,53 +122,13 @@
 ---
 
 <div align="center">
-  <h2>Live GitHub Telemetry</h2>
+  <h2>GitHub Activity &amp; Streak</h2>
   <p><em>Calibrated to IST (UTC+5:30).</em></p>
 
   <br/>
 
-  <!-- Live Contribution Graph -->
-  <img width="94%" src="https://ghchart.rshah.org/0071e3/priyanshu23216" alt="Priyanshu Singh Contribution Graph" />
-
-  <br/><br/>
-
-  <!-- Animated Contribution Snake -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyanshu23216/priyanshu23216/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/priyanshu23216/priyanshu23216/output/github-contribution-grid-snake.svg" />
-    <img width="94%" alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/priyanshu23216/priyanshu23216/output/github-contribution-grid-snake-dark.svg" />
-  </picture>
-
-  <br/><br/>
-
-  <!-- Animated Streak Card (IST) -->
-  <img width="86%" src="https://streak-stats.demolab.com?user=priyanshu23216&timezone=Asia/Kolkata&hide_border=true&background=000000&ring=0071E3&fire=2997FF&currStreakLabel=2997FF&sideLabels=A1A1A6&currStreakNum=F5F5F7&sideNums=F5F5F7&dates=86868B&stroke=1D1D1F" alt="GitHub Streak Stats (IST)" />
-
-  <br/><br/>
-
-  <!-- Live Summary Cards -->
-  <img width="92%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=priyanshu23216&theme=github_dark" alt="Profile Details" />
-
-  <br/><br/>
-
-  <table>
-    <tr>
-      <td align="center" width="50%">
-        <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=priyanshu23216&theme=github_dark" alt="GitHub Stats" />
-      </td>
-      <td align="center" width="50%">
-        <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=priyanshu23216&theme=github_dark&utcOffset=5.5" alt="Productive Time (IST)" />
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="50%">
-        <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=priyanshu23216&theme=github_dark" alt="Repos per Language" />
-      </td>
-      <td align="center" width="50%">
-        <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=priyanshu23216&theme=github_dark" alt="Most Commit Language" />
-      </td>
-    </tr>
-  </table>
+  <!-- Streak Card (IST) -->
+  <img width="86%" src="https://streak-stats.demolab.com?user=priyanshu23216&timezone=Asia/Kolkata&hide_border=true&background=000000&ring=0071E3&fire=2997FF&currStreakLabel=2997FF&sideLabels=A1A1A6&currStreakNum=F5F5F7&sideNums=F5F5F7&dates=86868B&stroke=1D1D1F&v=2" alt="GitHub Streak Stats (IST)" />
 </div>
 
 <br/>
